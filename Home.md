@@ -1,2 +1,4 @@
 Welcome to the bradley wiki!
-![](https://imgur.com/a/Xc2TPH9)
+
+
+![Image](https://imgur.com/a/Xc2TPH9)
